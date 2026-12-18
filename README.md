@@ -110,8 +110,8 @@ Want automatic updates? Add this repository to [Obtainium](https://github.com/Im
 ## Sync between devices
 
 Plan on your phone, check on your computer. In **More → Settings → Sync between devices**, tap
-**Start syncing** to get a code, then enter it on your other device. Your team plans and starred combat
-arts stay the same everywhere.
+**Start syncing** to get a code, then enter it on your other device. Your team plans, starred combat
+arts and settings stay the same everywhere.
 
 There's no account and no email. Your plans are stored under that random code and nothing else, so
 keep the code to yourself. Codes nobody uses for about 13 months are deleted.
