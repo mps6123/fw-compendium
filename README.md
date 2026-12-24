@@ -34,7 +34,7 @@ Plan every route, find each unit's best classes, and look anything up, all on yo
 <td width="50%" valign="top">
 
 ### Units
-- Growths, bases, boons and banes
+- Growths, bases, boons and banes at the top of the page
 - Personal skills with unlock levels, Blaze Arts and Bloodmarks
 - How to recruit them on each route, plus Part 2, Part 3 and DLC joins
 - Every class ranked for them, and a growth preview in any class
@@ -54,6 +54,12 @@ Plan every route, find each unit's best classes, and look anything up, all on yo
 </tr>
 <tr>
 <td valign="top">
+
+### Stats calculator
+- Expected stats at any level for your route and class path
+- Type in your unit's stats to see how far above or below average they are
+- How much luck can swing each stat, from thousands of simulated runs
+- Who you double, and who doubles you, in each chapter
 
 ### Team planner
 - An army per route and a merged Part 3 roster
@@ -110,8 +116,8 @@ Want automatic updates? Add this repository to [Obtainium](https://github.com/Im
 ## Sync between devices
 
 Plan on your phone, check on your computer. In **More → Settings → Sync between devices**, tap
-**Start syncing** to get a code, then enter it on your other device. Your team plans, starred combat
-arts and settings stay the same everywhere.
+**Start syncing** to get a code, then enter it on your other device. Your team plans, calculator
+setups, starred combat arts and settings stay the same everywhere.
 
 There's no account and no email. Your plans are stored under that random code and nothing else, so
 keep the code to yourself. Codes nobody uses for about 13 months are deleted.
@@ -119,11 +125,12 @@ keep the code to yourself. Codes nobody uses for about 13 months are deleted.
 ## FAQ
 
 **Is it free?**
-Yes, completely: no ads, no in-app purchases, no tracking.
+Yes, completely: no ads and no in-app purchases.
 
 **Does it collect any data?**
-No. Everything stays on your device. The only thing that ever leaves it is your plans, and only if you
-turn on sync.
+Nothing personal. Your plans and stats stay on your device unless you turn on sync. If you send a mistake
+report, your message, the page and the app version are saved. The website counts visits with Cloudflare's
+cookie-free analytics, which don't identify you.
 
 **Which version of the game is it for?**
 Version 1.2.0 with Expansion Pass Wave 2 (Aurora, Smyrnos and Jurah, plus Anna). Units that can't be
@@ -134,7 +141,8 @@ It covers the whole game, Part 3 included: unit names, recruitments, quests and 
 don't spell out story events, but browsing Part 3 content will tell you who shows up.
 
 **Something's wrong in the data.**
-Please [open an issue](../../issues/new) with the unit, class or page and what the game shows.
+Tap **Report a mistake** at the bottom of the page it's on (no account needed), or
+[open an issue](../../issues/new) with the unit, class or page and what the game shows.
 
 ## Credits
 
